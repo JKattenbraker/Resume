@@ -6,6 +6,77 @@ In this document, you will see several links leading to live projects for the co
 
 These projects are considered property of First to the Finish Inc., so I am not able to give direct view acccess to the code behind the projects.
 
+# Welcome to My Project Repository
+
+Thank you for visiting my project portfolio. Here you will find software applications and technical solutions that I have designed and developed throughout my personal and professional experience as a software developer and IT systems administrator.
+
+My projects focus on solving real-world problems through software development, systems integration, business process automation, and maintainable application design.
+
+If you have any questions, comments, or feedback regarding my projects, please feel free to contact me at jasonkattenbraker@gmail.com.
+
+## Personal Software Development Projects
+
+### 1. [AeroPlan — Aviation Planning Software](https://github.com/JKattenbraker/AeroPlan)
+
+**Project Status:** Active Development
+
+**Technologies:** C#, .NET 10, ASP.NET Core, Entity Framework Core, SQL Server, JavaScript, HTML, CSS, Git, and xUnit.
+
+AeroPlan is an independent software development project focused on building a structured aviation planning application while expanding my hands-on experience with modern software engineering technologies, development practices, and application architecture.
+
+#### Project Overview and Goals
+
+- Develop a maintainable and extensible aviation planning application.
+- Implement a layered architecture separating business logic, infrastructure, and application interfaces.
+- Develop RESTful APIs for communication between application components.
+- Implement relational database integration using SQL Server and Entity Framework Core.
+- Establish unit and integration testing infrastructure.
+- Utilize Git version control, feature branching, and GitHub issue tracking.
+- Apply iterative development practices throughout the software development lifecycle.
+- Expand practical experience with C# and the .NET ecosystem.
+
+#### Application Architecture
+
+The solution is organized into five primary projects:
+
+| Project | Purpose |
+| --- | --- |
+| AeroPlan.Core | Domain models and core business logic |
+| AeroPlan.Infrastructure | Database access and infrastructure |
+| AeroPlan.API | REST API and application interfaces |
+| AeroPlan.UnitTests | Unit testing |
+| AeroPlan.IntegrationTests | Integration testing |
+
+#### Development Practices
+
+- Layered software architecture
+- Separation of concerns
+- RESTful API development
+- Relational database integration
+- Version control and feature branching
+- Issue-based development
+- Software testing infrastructure
+- Technical documentation
+
+#### Source Code
+
+The source code is available for review in the dedicated project repository. AeroPlan is under active development, with additional functionality, testing, and documentation planned.
+
+[View AeroPlan GitHub Repository](https://github.com/JKattenbraker/AeroPlan)
+
+---
+
+## Professional Software Development Projects
+
+### First to the Finish, Inc.
+
+The following projects are live production applications that I independently designed, developed, implemented, and maintained during my employment at First to the Finish.
+
+These applications demonstrate practical experience in customer-facing software development, business process automation, API integration, production software maintenance, and requirements-driven development.
+
+The source code for these projects is proprietary to First to the Finish, Inc. and is not publicly available. However, links to the live applications are provided below for demonstration purposes.
+
+
 
 ### 1. [Team Artwork Generator](https://firsttothefinish.com/pages/art-generator "Art Generator")
 This project was coded using the following languages: JavaScript, Shopify Liquid, CSS5, and HTML5. It was designed completely web-based, so no external system would need to be running to reduce cost on the company due to limitations in budget. Implemented in early 2026.
