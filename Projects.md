@@ -78,7 +78,7 @@ The source code for these projects is proprietary to First to the Finish, Inc. a
 
 
 
-### 1. [Team Artwork Generator](https://firsttothefinish.com/pages/art-generator "Art Generator")
+### 2. [Team Artwork Generator](https://firsttothefinish.com/pages/art-generator "Art Generator")
 This project was coded using the following languages: JavaScript, Shopify Liquid, CSS5, and HTML5. It was designed completely web-based, so no external system would need to be running to reduce cost on the company due to limitations in budget. Implemented in early 2026.
 
 #### Project Overview and Goals
@@ -106,7 +106,7 @@ This project was coded using the following languages: JavaScript, Shopify Liquid
 - Improved timeframe for creation of team stores. (no longer waiting on Graphics department to create designs)
 
 
-### 2. [Team Tent Designer](https://firsttothefinish.com/pages/tent-builder "Tent Builder")
+### 3. [Team Tent Designer](https://firsttothefinish.com/pages/tent-builder "Tent Builder")
 This project was coded using the following languages: JavaScript, Shopify Liquid, CSS5, and HTML5. External APIs are made for emailing, pdf storage, and order readiness. Implemented in Fall of 2024 with dozens of fixes and feature updates. 
 
 #### Project Overview and Goals
@@ -157,7 +157,7 @@ This project was coded using the following languages: JavaScript, Shopify Liquid
 - Improved tent design workflow by 61%. (Graphics department only needs to handle designs for ready-to-place orders now)
 - Improved tent leads to order conversion by 117%. (Number of tents sold prior years to years since implementation)
 
-### 3. [Track & Cross-Country Uniform Designer](https://firsttothefinish.com/pages/track-xc-singlet-builder "Track and XC Builder")
+### 4. [Track & Cross-Country Uniform Designer](https://firsttothefinish.com/pages/track-xc-singlet-builder "Track and XC Builder")
 This project was coded using the following languages: JavaScript, Shopify Liquid, CSS5, and HTML5. External APIs are made for emailing, pdf storage, and order readiness. Implemented in Winter of 2024 with dozens of fixes and feature updates since launch. 
 
 #### Project Overview and Goals
@@ -212,7 +212,7 @@ This project was coded using the following languages: JavaScript, Shopify Liquid
 - Improved design workflow by 42%. (Graphics department only needs to handle designs for ready-to-place orders now)
 - Improved uniform leads to order conversion by 67%. (Number of uniforms orders prior years to years since implementation)
 
-### 4. [Football Uniform Designer](https://firsttothefinish.com/pages/football-jersey-builder "Football Builder")
+### 5. [Football Uniform Designer](https://firsttothefinish.com/pages/football-jersey-builder "Football Builder")
 This project was coded using the following languages: JavaScript, Shopify Liquid, CSS5, and HTML5. External APIs are made for emailing, pdf storage, and order readiness. Implemented in Winter of 2025-2026 with dozens of fixes and feature updates since launch. 
 
 #### Project Overview and Goals
